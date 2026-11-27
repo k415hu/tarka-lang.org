@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="04%20Inference%20%E0%A4%A4%401x.png" alt="tarka logo" width="480">
+</p>
+
 <h1 align="center">तर्क</h1>
 
 https://agentlanguages.dev/
