@@ -1,3 +1,5 @@
+<h1 align="center">तर्क</h1>
+
 https://agentlanguages.dev/
 
 https://agentlanguages.dev/languages/nanolang/
